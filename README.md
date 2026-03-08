@@ -56,20 +56,6 @@ I'm driven by the belief that great software should not only work reliably — i
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Almudena's GitHub Stats](https://github-readme-stats.vercel.app/api?username=amanzanal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amanzanal&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
 *Always growing. Always learning. Open to new challenges.* 
 
 </div>
